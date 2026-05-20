@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Just give a shit. Try it." />
+    <meta property="og:title" content="justgivea.sh" />
+    <meta property="og:description" content="Just give a shit. Try it." />
+    <title>justgivea.sh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet" />
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        background: #0a0a0a;
+        color: #e8e8e8;
+        font-family: 'Space Grotesk', -apple-system, sans-serif;
+        height: 100dvh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        -webkit-font-smoothing: antialiased;
+      }
+      .manifesto {
+        text-align: center;
+        padding: 2rem;
+        animation: breathe 0.8s ease both;
+      }
+      .line {
+        font-size: clamp(1.4rem, 4vw, 2.2rem);
+        font-weight: 400;
+        letter-spacing: -0.01em;
+        line-height: 1.6;
+        color: #e8e8e8;
+      }
+      .line:first-child {
+        color: #888;
+        font-size: clamp(1rem, 2.5vw, 1.3rem);
+        margin-bottom: 0.25rem;
+      }
+      .period {
+        color: #d4a24e;
+        text-decoration: none;
+        transition: color 0.3s;
+        cursor: pointer;
+      }
+      .period:hover {
+        color: #e8e8e8;
+      }
+      @keyframes breathe {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="manifesto">
+      <p class="line">hey.</p>
+      <p class="line">just give a shit<a href="https://theirside.ai" class="period">.</a></p>
+      <p class="line">try it<a href="https://theirside.ai" class="period">.</a></p>
+    </div>
+  </body>
+</html>
